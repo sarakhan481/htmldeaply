@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    
+    <h1>Student Registration Form</h1>
+    <hr>
+
+    
+    <form>
+
+        
+        <table border="1" cellpadding="8">
+
+            
+            <tr>
+                <td><label for="name">Full Name</label></td>
+                <td>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </td>
+            </tr>
+
+            
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </td>
+            </tr>
+
+           
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td>
+                    <input type="password" id="password" required>
+                </td>
+            </tr>
+
+          
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+           
+            <tr>
+                <td>Skills</td>
+                <td>
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript
+                </td>
+            </tr>
+
+            
+            <tr>
+                <td>Department</td>
+                <td>
+                    <select required>
+                        <option value="">Select Department</option>
+                        <option>Software Engineering</option>
+                        <option>Computer Science</option>
+                        <option>Information Technology</option>
+                    </select>
+                </td>
+            </tr>
+
+  
+            <tr>
+                <td>Address</td>
+                <td>
+                    <textarea rows="4" cols="30"
+                        placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <hr>
+
+    
+    <h2>Sample Student Records</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Email</th>
+        </tr>
+
+        <tr>
+            <td>Sara Khan</td>
+            <td>Software Engineering</td>
+            <td>sara@email.com</td>
+        </tr>
+
+        <tr>
+            <td>Ali Ahmed</td>
+            <td>Computer Science</td>
+            <td>ali@email.com</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+
+    <h2>Example of Rowspan</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Teacher</th>
+            <th>Subject</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Mr. Ahmed</td>
+            <td>HTML</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <!-- Table showing colspan -->
+    <h2>Example of Colspan</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th colspan="3">Student Marks</th>
+        </tr>
+
+        <tr>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>JavaScript</th>
+        </tr>
+
+        <tr>
+            <td>90</td>
+            <td>85</td>
+            <td>88</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
